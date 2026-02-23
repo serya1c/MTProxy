@@ -1,0 +1,5 @@
+pyTelegramBotAPI
+docker
+python-dotenv
+tomli
+tomli-w

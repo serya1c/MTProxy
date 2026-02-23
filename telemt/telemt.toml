@@ -1,0 +1,30 @@
+show_link = [
+    "user1",
+]
+upstreams = [
+    { type = "direct", enabled = true, weight = 10 },
+]
+
+[general]
+prefer_ipv6 = false
+fast_mode = true
+use_middle_proxy = false
+
+[general.modes]
+classic = false
+secure = false
+tls = true
+
+[server]
+port = 443
+listen_addr_ipv4 = "0.0.0.0"
+listen_addr_ipv6 = "::"
+
+[censorship]
+tls_domain = "putherefakedomain"
+mask = true
+mask_port = 443
+fake_cert_len = 2048
+
+[access.users]
+user1 = "55f5ae8ff423e5e77951760066a2d816"
